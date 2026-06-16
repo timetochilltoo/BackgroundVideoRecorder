@@ -1,0 +1,87 @@
+<?xml version="1.0" encoding="utf-8"?>
+<PreferenceScreen xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto">
+
+    <PreferenceCategory
+        android:title="Video Settings"
+        android:key="video_settings_category">
+
+        <ListPreference
+            android:key="video_quality"
+            android:title="Video Quality"
+            android:entries="@array/video_quality_entries"
+            android:entryValues="@array/video_quality_values"
+            android:defaultValue="1080p"
+            android:icon="@android:drawable/ic_menu_view" />
+
+        <ListPreference
+            android:key="camera_facing"
+            android:title="Default Camera"
+            android:entries="@array/camera_facing_entries"
+            android:entryValues="@array/camera_facing_values"
+            android:defaultValue="back"
+            android:icon="@android:drawable/ic_menu_camera" />
+
+        <SwitchPreferenceCompat
+            android:key="enable_autofocus"
+            android:title="Enable Autofocus"
+            android:defaultValue="true"
+            android:icon="@android:drawable/ic_menu_zoom" />
+
+        <SwitchPreferenceCompat
+            android:key="enable_stabilization"
+            android:title="Video Stabilization"
+            android:summary="Stabilize video during recording"
+            android:defaultValue="true"
+            android:icon="@android:drawable/ic_menu_rotate" />
+
+        <SwitchPreferenceCompat
+            android:key="enable_flashlight"
+            android:title="Enable Flashlight"
+            android:summary="Turn on flashlight while recording"
+            android:defaultValue="false"
+            android:icon="@android:drawable/ic_menu_day" />
+
+    </PreferenceCategory>
+
+    <PreferenceCategory
+        android:title="Recording Settings"
+        android:key="recording_settings_category">
+
+        <SwitchPreferenceCompat
+            android:key="vibrate_on_start"
+            android:title="Vibrate on Start"
+            android:summary="Vibrate when recording starts"
+            android:defaultValue="true"
+            android:icon="@android:drawable/ic_lock_silent_mode_off" />
+
+        <SwitchPreferenceCompat
+            android:key="shutter_sound"
+            android:title="Shutter Sound"
+            android:summary="Play sound when recording starts"
+            android:defaultValue="true"
+            android:icon="@android:drawable/ic_lock_silent_mode" />
+
+        <SwitchPreferenceCompat
+            android:key="show_stop_notification"
+            android:title="Stop Notification"
+            android:summary="Show notification when recording stops"
+            android:defaultValue="true"
+            android:icon="@android:drawable/ic_popup_reminder" />
+
+    </PreferenceCategory>
+
+    <PreferenceCategory
+        android:title="Storage Settings"
+        android:key="storage_settings_category">
+
+        <Preference
+            android:key="storage_info"
+            android:title="Storage Location"
+            android:summary="Videos are saved to:\nMovies/BackgroundVideoRecorder"
+            android:icon="@android:drawable/ic_menu_save"
+            android:selectable="false" />
+
+    </PreferenceCategory>
+
+</PreferenceScreen>

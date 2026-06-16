@@ -1,0 +1,26 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    
+    <!-- Large red circle (outer) -->
+    <path
+        android:fillColor="#E53935"
+        android:pathData="M54,54 m-35,0 a35,35 0 1,1 70,0 a35,35 0 1,1 -70,0"/>
+    
+    <!-- White ring -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M54,54 m-28,0 a28,28 0 1,1 56,0 a28,28 0 1,1 -56,0"/>
+    
+    <!-- Inner red circle -->
+    <path
+        android:fillColor="#E53935"
+        android:pathData="M54,54 m-20,0 a20,20 0 1,1 40,0 a20,20 0 1,1 -40,0"/>
+        
+    <!-- Small center red circle -->
+    <path
+        android:fillColor="#C62828"
+        android:pathData="M54,54 m-10,0 a10,10 0 1,1 20,0 a10,10 0 1,1 -20,0"/>
+</vector>
